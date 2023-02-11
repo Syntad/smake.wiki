@@ -1,8 +1,9 @@
 # Plugins (Unreleased, WIP)
 
-> Like smake files, plugins are *not* sandboxed. Please be careful when installing plugins.
+> :warning: **Like smake files, plugins are not sandboxed. Please be careful when installing plugins.**
 
-Smake supports plugins in the form of Lua files.
+## Installing a plugin
+Find the Lua script(s) for your plugin and move them into your plugins directory.
 
 ## Executing a plugin
 To execute a plugin simply type `smake -p <name>` replacing <name> with the name of the plugin. You can add any flags after that for the plugin to use.
