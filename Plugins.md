@@ -2,7 +2,7 @@
 
 Smake supports plugins in the form of Lua files.
 
-## Executing a plugin
+### Executing a plugin
 To execute a plugin simply type `smake -p <name>` replacing <name> with the name of the plugin. You can add any flags after that for the plugin to use.
 
 ### Plugins.Register(name: string, callback: function)
