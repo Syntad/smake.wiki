@@ -1,0 +1,18 @@
+# Plugins (Unreleased, WIP)
+
+Smake supports plugins in the form of Lua files.
+
+## Executing a plugin
+To execute a plugin simply type `smake -p <name>` replacing <name> with the name of the plugin. You can add any flags after that for the plugin to use.
+
+### Plugins.Register(name: string, callback: function)
+Registers a new plugin with the specified name and callback.
+
+### Plugins.ParseFlags(optstring: string)
+Parses flags based on the optstring. This function uses `getopt` internally, look at the [specification](https://man7.org/linux/man-pages/man3/getopt.3.html) to see how to create `optstring`.
+
+### Plugins.SerializeFlags()
+Serializes all the flags passed to the plugin. For example, `smake -p test -a -b -c arg` would return `-a -b -c arg`.
+
+### Plugins.Arguments
+A table of arguments provided to the plugin. For example `smake -p test -a -b -c arg` would have `{ "-a", "-b", "-c", "arg" }` as its arguments.
