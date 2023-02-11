@@ -1,5 +1,7 @@
 # Plugins (Unreleased, WIP)
 
+> Like smake files, plugins are *not* sandboxed. Please be careful when installing plugins.
+
 Smake supports plugins in the form of Lua files.
 
 ## Executing a plugin
