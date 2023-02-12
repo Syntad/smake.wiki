@@ -2,6 +2,8 @@
 
 > :warning: **Like smake files, plugins are not sandboxed. Please be careful when installing plugins.**
 
+> :white_check_mark: **Plugins have access to the smake api, so you can use any libraries or globals you would use in a smake file.
+
 ## Installing a plugin
 Find the Lua script(s) for your plugin and move them into your plugins directory.
 
