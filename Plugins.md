@@ -23,7 +23,7 @@ Serializes all the flags passed to the plugin. For example, `smake -p test -a -b
 A table of arguments provided to the plugin. For example `smake -p test -a -b -c arg` would have `{ "-a", "-b", "-c", "arg" }` as its arguments.
 
 ## Example
-Here is a super simple echo plugin. The plugin is stored inside of `echo.lua` in the plugins directory.
+Here is a super simple echo plugin. The code is stored inside of `echo.lua` in the plugins directory.
 
 ```lua
 print(Plugin.SerializeFlags())
