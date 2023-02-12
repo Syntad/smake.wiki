@@ -9,18 +9,24 @@ Find the Lua script(s) for your plugin and move them into your plugins directory
 To execute a plugin simply type `smake -p <name>` replacing <name> with the name of the plugin. You can add any flags after that for the plugin to use.
 
 ## Creating a plugin
-Creating a plugin is easy. Simply create a Lua file inside of your plugins directory and start writing code.
+Creating a plugin is easy. Simply create a Lua file with the name of your plugin inside of your plugins directory and start writing code.
 
 ## Documentation
 
-### Plugins.Register(name: string, callback: function)
-Registers a new plugin with the specified name and callback.
-
-### Plugins.ParseFlags(optstring: string)
+### Plugin.ParseFlags(optstring: string)
 Parses flags based on the optstring. This function uses `getopt` internally, look at the [specification](https://man7.org/linux/man-pages/man3/getopt.3.html) to see how to create `optstring`.
 
-### Plugins.SerializeFlags()
+### Plugin.SerializeFlags()
 Serializes all the flags passed to the plugin. For example, `smake -p test -a -b -c arg` would return `-a -b -c arg`.
 
-### Plugins.Arguments
+### Plugin.Arguments
 A table of arguments provided to the plugin. For example `smake -p test -a -b -c arg` would have `{ "-a", "-b", "-c", "arg" }` as its arguments.
+
+## Example
+Here is a super simple echo plugin. The plugin is stored inside of `echo.lua` in the plugins directory.
+
+```lua
+print(Plugin.SerializeFlags())
+```
+
+Now echo "Hello World!" by typing `smake -p echo Hello World!`
