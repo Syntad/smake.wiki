@@ -1,0 +1,18 @@
+# Configuration
+
+Smake can be configured either globally or locally.
+
+## Configuring Globally
+
+Global Configuration Locations: \
+Windows: `%PROGRAMDATA%\smake\config.json` \
+MacOS and Linux: `$HOME/.smake/config.json`
+
+If you do not use the provided install file to install Smake for the first time, you may have to create the directories yourself. You will have to create `config.json` if this is your first time configuring Smake.
+
+Global Options:
+* pluginsDirectory: An absolute path to your global plugins directory. Defaults to `%PROGRAMDATA%\smake\plugins` on Windows and `$HOME/.smake/plugins` on MacOS and Linux.
+
+## Configuring Locally
+
+This is useful for configuring Smake for your specific project.
