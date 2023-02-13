@@ -15,4 +15,7 @@ Global Options:
 
 ## Configuring Locally
 
-This is useful for configuring Smake for your specific project.
+This is useful for configuring Smake for your project. Simply create a `smake.json` file in your project directory and write your configuration there.
+
+Local Options:
+* pluginsDirectory: A relative path to your project's Smake plugins directory.
