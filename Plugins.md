@@ -28,6 +28,8 @@ A table of arguments provided to the plugin. For example `smake -p test -a -b -c
 
 ## Include Documentation
 
+> :warning: **The Plugin.Include function can only return one value.**
+
 To allow your plugin to be included in a Smake file, simply make a `Plugin.Include` function and return anything necessary.
 
 ## Example
