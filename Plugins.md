@@ -30,7 +30,7 @@ A table of arguments provided to the plugin. For example `smake -p test -a -b -c
 
 ## Include Documentation
 
-> :warning: **The Plugin.Include function can only return one value.**
+> :warning: **Keep globals to a minimum to prevent polluting the main Smake environment. The global environment is shared between all plugins and the main Smake file.**
 
 To allow your plugin to be included in a Smake file, simply make a `Plugin.Include` function and return anything necessary.
 
