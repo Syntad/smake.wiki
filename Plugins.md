@@ -31,10 +31,7 @@ A table of arguments provided to the plugin. For example `smake -p test -a -b -c
 To allow your plugin to be included in a Smake file, simply make a `Plugin.Include` function and return anything necessary.
 
 ## Example
-Here is a super simple echo plugin. The code is stored inside of `echo.lua` in the plugins directory. This plugin can be invoked through the CLI `smake -p echo Hello World!` or included in a Smake file
-```lua
-local echo = include('echo')
-echo('Hello World!')```
+Here is a super simple echo plugin. The code is stored inside of `echo.lua` in the plugins directory.
 
 ```lua
 function Plugin.Command()
@@ -46,4 +43,8 @@ function Plugin.Include()
 end
 ```
 
-Now echo "Hello World!" by typing `smake -p echo Hello World!`
+This plugin can be invoked through the CLI `smake -p echo Hello World!` or included in a Smake file
+```lua
+local echo = include('echo')
+echo('Hello World!')
+```
