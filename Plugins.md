@@ -43,7 +43,9 @@ function Plugin.Include()
 end
 ```
 
-This plugin can be invoked through the CLI `smake -p echo Hello World!` or included in a Smake file
+This plugin can be invoked through the CLI \
+`smake -p echo Hello World!` \
+or included in a Smake file
 ```lua
 local echo = include('echo')
 echo('Hello World!')
