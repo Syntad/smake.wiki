@@ -15,4 +15,4 @@ First make sure you are in the smake directory. If you already have smake instal
 * cd into the smake directory
 * Run this build command, replacing LUA_PATH with the path to your lua build: `g++ *.cpp src/*.cpp -Iinclude -I LUA_PATH -L LUA_PATH -llua -std=c++2a`
 
-For an example on how to build with g++, look at the `make.lua` file that smake uses to build itself.
+For an example on how to build with g++, look at the `smake.lua` file that smake uses to build itself.
