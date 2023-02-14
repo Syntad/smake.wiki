@@ -12,6 +12,7 @@ If you do not use the provided install file to install Smake for the first time,
 
 Global Options:
 * pluginsDirectory: An absolute path to your global plugins directory. Defaults to `%PROGRAMDATA%\smake\plugins` on Windows and `$HOME/.smake/plugins` on MacOS and Linux.
+* smakeFileName: The default file name for Smake files. Defaults to "smake.lua".
 
 ## Configuring Locally
 
@@ -19,3 +20,4 @@ This is useful for configuring Smake for your project. Simply create a `smake.js
 
 Local Options:
 * pluginsDirectory: A relative path to your project's Smake plugins directory.
+* smakeFileName: The file name for the Smake file. Defaults to "smake.lua".
