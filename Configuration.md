@@ -5,7 +5,7 @@ Smake can be configured either globally or locally.
 ## Configuring Globally
 
 Global Configuration Locations: \
-Windows: `%PROGRAMDATA%\smake\config.json` \
+Windows: `%APPDATA%\Syntad\Smake\config.json` \
 MacOS and Linux: `$HOME/.smake/config.json`
 
 If you do not use the provided install file to install Smake for the first time, you may have to create the directories yourself. You will have to create `config.json` if this is your first time configuring Smake.
