@@ -18,5 +18,5 @@ The using function specifies what smake libraries you are using. For example, if
 > run \
 The run function runs system command(s). There is no return value for `run` as it is intended to be used for basic commands. Look at [the smake build file](https://github.com/Syntad/smake/blob/main/make.lua) for an example.
 
-> run \
+> runIn \
 The runIn function runs system command(s) in a specified directory. The first argument is the directory and the arguments after are the commands to run.
