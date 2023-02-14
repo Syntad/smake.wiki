@@ -1,4 +1,4 @@
-# Libraries
+# Official Plugins
 
 ## Notes
 > Arguments in descriptions are formatted as \<name>
