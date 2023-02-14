@@ -32,7 +32,7 @@ A table of arguments provided to the plugin. For example `smake -p test -a -b -c
 
 > :warning: **Keep globals to a minimum to prevent polluting the main Smake environment. The global environment is shared between all plugins and the main Smake file.**
 
-To allow your plugin to be imported in a Smake file, simply make a `Plugin.Import` function and return anything necessary.
+To allow your plugin to be imported in a Smake file, simply make a `Plugin.Import` function and return anything necessary. To import a plugin, simply call `import` with the plugin's name. If you give `import` true as a second argument, all tables returned from the plugin will be made global.
 
 ## Example
 Here is a super simple echo plugin. The code is stored inside of `echo.lua` in the plugins directory.
