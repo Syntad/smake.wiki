@@ -42,7 +42,7 @@ function Plugin.Command()
     print(Plugin.SerializeFlags())
 end
 
-function Plugin.Include()
+function Plugin.Import()
     return print
 end
 ```
@@ -51,6 +51,6 @@ This plugin can be invoked through the CLI \
 `smake -p echo Hello World!` \
 or included in a Smake file
 ```lua
-local echo = include('echo')
+local echo = import('echo')
 echo('Hello World!')
 ```
