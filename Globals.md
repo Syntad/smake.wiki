@@ -3,7 +3,7 @@
 Smake has a few globals that configure the build environment regardless of what you are building.
 
 > smake \
-The smake global is used to add functions that can be called by build flags. `smake.build` is called by default unless other function flags are present and `b` is absent. Check [flags](flags) for more information. \
+The smake global is used to add functions that can be called by build flags. `smake.init` is called any time the Smake file is ran. `smake.build` is called by default unless other function flags are present and `b` is absent. Check [flags](flags) for more information. \
 Adding a function to `smake` will allow you to call it with the Smake CLI. For example, you could do something like
 > ```lua
 > function smake.print(str)
