@@ -4,7 +4,7 @@
 > Arguments in descriptions are formatted as \<name>
 
 ## gpp
-All functions can be called more than once, but some will override the value if called multiple times. This plugin can also be called through the CLI by giving it an input file that calls all the build functions. For example, the plugin could be invoked with `smake -p smake/gpp main.lua`. To see an example of how to use this plugin in a Smake file, look at the [Smake build file](https://github.com/Syntad/smake/blob/main/make.lua).
+All functions can be called more than once, but some will override the value if called multiple times. This plugin can also be called through the CLI by giving it an input file that calls all the build functions. For example, the plugin could be invoked with `smake -p smake/gpp main.lua`. To see an example of how to use this plugin in a Smake file, look at the [Smake build file](https://github.com/Syntad/smake/blob/main/smake.lua).
 
 ### standard(std: string)
 Specifies the c++ standard. This is equivalent to the `-std=<std>`.
