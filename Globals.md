@@ -12,7 +12,7 @@ The smake global is used to add functions that can be called with Smake. If no n
 > then run `smake print hello`.
 
 > run \
-The run function runs system command(s). There is no return value for `run` as it is intended to be used for basic commands. Look at [the smake build file](https://github.com/Syntad/smake/blob/main/make.lua) for an example.
+The run function runs system command(s). There is no return value for `run` as it is intended to be used for basic commands. Look at [the smake build file](https://github.com/Syntad/smake/blob/main/smake.lua) for an example.
 
 > runIn \
 The runIn function runs system command(s) in a specified directory. The first argument is the directory and the arguments after are the commands to run.
