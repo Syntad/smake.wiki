@@ -26,3 +26,6 @@ Adds flags to the g++ command. This is equivalent to `<flags>`.
 
 ### build()
 Finalizes the build and runs the build command.
+
+### generateCompileFlags()
+Generates `compile_flags.txt` for clangd.
