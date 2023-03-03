@@ -4,7 +4,7 @@ In development smake is built by itself, but you can build it with basically any
 
 ## Building with smake
 
-First make sure you are in the smake directory. If you already have smake installed from a prebuilt binary, all you have to do is download Lua as described below and run `smake`. If your system is Unix based, smake can most likely download Lua for you by running `smake install`. If Lua was added correctly, run `smake` and it will build everything for you.
+First make sure you are in the smake directory. If you already have smake installed from a prebuilt binary, all you have to do is run `smake`.
 
 > The default smake file will use `-static-libgcc -static-libstdc++` on Windows because it assumes it is using Mingw and creates a portable executable.
 
