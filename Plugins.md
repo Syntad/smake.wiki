@@ -17,7 +17,7 @@ Creating a plugin is easy. Simply create a Lua file with the name of your plugin
 
 > :warning: **It is recommended to always use `Plugin.Command` for CLI plugins so things don't error when imported in a Smake file. Fields available in the Plugin API for CLI execution will not exist when being imported.**
 
-> Plugin.Commands is a variadic function that takes command line arguments.
+> :white_check_mark: Plugin.Commands is a variadic function that takes command line arguments.
 
 Start by making a `Plugin.Command` function that is invoked through the Smake CLI. Look below for examples.
 
