@@ -10,5 +10,5 @@ Documentation \
 [Plugins](https://github.com/Syntad/smake/wiki/Plugins)
 
 Resources \
-[Official Plugins](https://github.com/Syntad/smake-plugins)
+[Official Plugins](https://github.com/Syntad/smake-plugins) \
 [LSP Library](https://github.com/Syntad/smake-lsp-library)
