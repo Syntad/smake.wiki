@@ -37,8 +37,8 @@ To allow your plugin to be imported in a Smake file, simply make a `Plugin.Impor
 Here is a super simple echo plugin. The code is stored inside of `echo.lua` in the plugins directory.
 
 ```lua
-function Plugin.Command()
-    print(Plugin.SerializeFlags())
+function Plugin.Command(...)
+    print(...)
 end
 
 function Plugin.Import()
