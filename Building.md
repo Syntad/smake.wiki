@@ -4,7 +4,7 @@ In development smake is built by itself, but you can build it with basically any
 
 ## Building with smake
 
-> :warning: If you are using Cygwin make sure you have Perl installed to build OpenSSL.
+> :warning: If you are using Cygwin make sure you have Perl installed to build OpenSSL and Curl.
 
 > :information_source: The default smake file will use `-static-libgcc -static-libstdc++` on Windows because it assumes it is using Mingw and creates a portable executable.
 
