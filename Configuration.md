@@ -21,3 +21,11 @@ This is useful for configuring Smake for your project. Simply create a `smake.js
 Local Options:
 * pluginsDirectory: A relative path to your project's Smake plugins directory.
 * smakeFileName: The file name for the Smake file. Defaults to "smake.lua".
+* defaultCommand: The default command to execute when typing `smake`. This is `build` by default.
+* aliases: A map of aliases for commands. Example:
+```json
+{
+    "b": "build",
+    "i": "install"
+}
+```
