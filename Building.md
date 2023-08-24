@@ -4,9 +4,11 @@ In development smake is built by itself, but you can build it with basically any
 
 ## Building with smake
 
-First make sure you are in the smake directory. If you already have smake installed from a prebuilt binary, all you have to do is run `smake`.
+> :warning: If you are using Cygwin make sure you have Perl installed to build OpenSSL.
 
-> The default smake file will use `-static-libgcc -static-libstdc++` on Windows because it assumes it is using Mingw and creates a portable executable.
+> :information_source: The default smake file will use `-static-libgcc -static-libstdc++` on Windows because it assumes it is using Mingw and creates a portable executable.
+
+First make sure you are in the smake directory. If you already have smake installed from a prebuilt binary, all you have to do is run `smake`.
 
 ## Building with g++
 
