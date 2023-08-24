@@ -10,9 +10,6 @@ First make sure you are in the smake directory. If you already have smake instal
 
 ## Building with g++
 
-* Get lua 5.4 source at https://www.lua.org/versions.html#5.4
-* Build lua, for instructions on how to do so visit https://www.lua.org/manual/5.4/readme.html
-* cd into the smake directory
-* Run this build command, replacing LUA_PATH with the path to your lua build: `g++ *.cpp src/*.cpp -Iinclude -I LUA_PATH -L LUA_PATH -llua -std=c++2a`
+You will need to build and link lua, rapidjson, openssl, and curl in order to build Smake. You can use Smake's build file and plugin source to see how Smake does it.
 
 For an example on how to build with g++, look at the `smake.lua` file that smake uses to build itself.
